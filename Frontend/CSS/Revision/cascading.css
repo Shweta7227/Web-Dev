@@ -1,0 +1,43 @@
+
+.position{
+   border:2px solid black;
+   height:100px;
+   width:100px;
+   margin:10px;
+   /* margin-bottom:1000px; */
+   /* border-color */
+}
+
+#pink{
+   background-color:pink;
+   
+   /* position:static;
+   margin: 100px;
+   margin-left:200px; */
+}
+#yellow{
+   background-color:yellow;
+   margin:40px;
+    position:relative;
+}
+#blue{
+   background-color:blue;
+   /* position:fixed; */
+
+
+}
+#green{
+   background-color:green;
+   /* margin:50px; */
+   /* position: sticky; */
+
+}
+#red{
+   background-color:red;
+}
+
+.box{
+    border: 2px solid black;
+    height: 700px;
+    width:500px;
+}

@@ -24,8 +24,8 @@
  h2{
     color: red !important;
  }
-  div{
-    color:blue;
+div{
+    color:rgb(35, 35, 108);
  }
  #inherit{
     border:2px dashed blue;
@@ -120,4 +120,100 @@
    /* transform: translate(100px, -100px); */
    transform: skew(80deg);
 
+
+}
+.box{
+   display: inline-block;
+   height:250px;
+   width:400px;
+   border:2px solid black;
+   box-shadow: 7px 7px 15px rgb(48, 51, 48);
+   background-image: url("bg-img.avif");
+   margin: 20px;
+   /* background-size: cover; */
+   margin-bottom: 50px;
  }
+#first{
+   /* //covering background with one image and croping the rst of part of that image */
+   background-size:cover;
+   
+}
+#second{
+   /* select min (height or wisdth) and change size according to that and keep the aspect ratio same and repeat the image if needed */
+   background-size:contain;
+}
+#third{
+   /* original size of image */
+   background-size:auto;
+}
+#fourth{
+   /* cus size of the image via magnitude of witdh and height of the image  */
+   /* width - height */
+   background-size:250px 100%;
+}
+
+.card1{
+   height:430px;
+   border: 3px solid rgb(171, 108, 30);
+   margin:10px 0px 20px 50px;
+   width: 350px;
+   box-shadow:2px 2px 5px rgb(216, 136, 38);
+   background-color:rgb(212, 156, 88);
+   /* background-image: url("image.png"); */
+   /* background-size: cover; */
+}
+.upper{
+   /* display:flex; */
+   border:1px solid rgb(171, 108, 30);
+   height:57%;
+   width: 100%;
+    background-image: url("image.png");
+   background-size:cover;
+
+}
+.upper img{
+   height:100%;
+   width:100%;
+   /* object-fit:cover; */
+  
+}
+
+.lower{
+   color: black;
+   padding-left: 120px;
+}
+
+.card1:hover{
+   box-shadow:  4px 4px 20px rgb(171, 108, 30);;
+}
+
+.position{
+   border:2px solid black;
+   height:100px;
+   width:100px;
+   margin:10px;
+   margin-bottom:30px;
+   /* border-color */
+}
+
+#pink{
+   background-color:pink;
+   position:static;
+}
+#yellow{
+   background-color:yellow;
+
+}
+#blue{
+   background-color:blue;
+   position:fixed;
+
+
+}
+#green{
+   background-color:green;
+
+}
+#red{
+   background-color:red;
+}
